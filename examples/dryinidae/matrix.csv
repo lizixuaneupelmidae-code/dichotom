@@ -1,0 +1,9 @@
+taxon,c1,c2,c4,c3,c5,c6
+anteon,1,0,0,1,1,0
+thaumatodryinus,1,0,0,2,1,0
+deinodryinus,1,0,1,3,1,0
+dryinus,1,1,1,1,1,0
+neodryinus,1,1,1,1,1,1
+gonatopus,0,1,1,?,0,0
+pseudogonatopus,0,1,1,?,1,0
+haplogonatopus,0,0,0,?,0,0

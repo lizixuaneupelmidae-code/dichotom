@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.dsh-office.*
+examples/*/输出/
+Metapelma-test/
+00-方案.md
+给朋友的合作邀约.md

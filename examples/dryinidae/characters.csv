@@ -1,0 +1,14 @@
+char_id,char_name,state_code,state_text
+c1,Female fore wing,0,"Fore wing absent or strongly reduced, represented by a small membranous lobe devoid of veins and not reaching the anterior margin of the metapectal-propodeal complex"
+c1,Female fore wing,1,"Fore wing fully developed, with distinct venation and completely folded over the body at rest"
+c2,Fore tarsus,0,"Fore tarsus not modified, with the fifth tarsomere slender and about as long as the fourth"
+c2,Fore tarsus,1,"Fore tarsus modified into a chela, with the fifth tarsomere enlarged and much longer than the fourth, and the claw enlarged and strongly curved"
+c3,Marginal cells,1,Fore wing with one marginal cell
+c3,Marginal cells,2,Fore wing with two marginal cells
+c3,Marginal cells,3,Fore wing with three marginal cells
+c4,Ovipositor sheaths,0,Ovipositor sheaths not exserted
+c4,Ovipositor sheaths,1,"Ovipositor sheaths distinctly exserted beyond the apex of the gaster, and visible in dorsal view"
+c5,Antenna,0,Antenna with nine flagellomeres
+c5,Antenna,1,Antenna with ten flagellomeres
+c6,Pronotum,0,Pronotum not crossed by a transverse carina
+c6,Pronotum,1,"Pronotum crossed by a strong transverse carina, so that the anterior collar is distinctly delimited and separated from the disc"

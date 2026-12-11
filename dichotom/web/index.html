@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检索表生成器</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">检索表生成器</div>
+  <input id="ptitle" class="title" spellcheck="false">
+  <span id="status" class="status"></span>
+  <button id="undo" class="icon" title="撤回（⌘Z）" disabled>↶</button>
+  <button id="redo" class="icon" title="恢复（⇧⌘Z）" disabled>↷</button>
+  <button id="export" class="primary">导出 Word</button>
+</header>
+
+<main>
+  <section class="left">
+    <div class="toolbar">
+      <button data-act="addtaxon">＋ 加分类单元</button>
+      <button data-act="addchar">＋ 加性状</button>
+      <span class="hint">拖列头调优先级 · 点格子改状态 · 点列头改状态文字</span>
+    </div>
+    <div id="gridwrap"></div>
+    <div id="issues"></div>
+  </section>
+
+  <aside class="right">
+    <section class="pane" id="pane-preview">
+      <div class="phead">检索表预览 <span class="psub">列序 = 分群优先级</span></div>
+      <div id="preview"></div>
+    </section>
+
+    <div class="splitter" id="splitter"></div>
+
+    <section class="pane" id="pane-tree">
+      <div class="phead">分支树
+        <span class="psub">红色 = 还没分开的组</span>
+        <button id="tree-toggle" class="ghost">收起</button>
+      </div>
+      <div id="tree"></div>
+      <div id="pickbar" class="hidden">
+        <span>已选 <b id="pickcount">0</b> 种</span>
+        <button id="dosplit" class="primary">分成一组</button>
+        <button id="clearpick" class="ghost">清除</button>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<div id="picker" class="hidden"></div>
+<div id="modal" class="hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

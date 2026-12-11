@@ -1,0 +1,9 @@
+taxon_id,name,author,rank
+anteon,Anteon,"Jurine, 1807",genus
+thaumatodryinus,Thaumatodryinus,"Perkins, 1905",genus
+deinodryinus,Deinodryinus,"Perkins, 1907",genus
+dryinus,Dryinus,"Latreille, 1804",genus
+neodryinus,Neodryinus,"Perkins, 1905",genus
+gonatopus,Gonatopus,"Ljungh, 1810",genus
+pseudogonatopus,Pseudogonatopus,"Perkins, 1905",genus
+haplogonatopus,Haplogonatopus,"Perkins, 1905",genus

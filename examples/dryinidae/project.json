@@ -1,0 +1,25 @@
+{
+  "title": "Key to the genera of Dryinidae (females)",
+  "slug": "Dryinidae-genera-key",
+  "style": "zootaxa",
+  "body_size": 9,
+  "line_spacing": 11,
+  "indent": 28,
+  "title_size": 11,
+  "dot_pitch": 9,
+  "dot_safety": 2.0,
+  "leader": "spaced",
+  "numbering": {
+    "period": true,
+    "alternative": "-"
+  },
+  "terminal": {
+    "abbreviate_genus": false,
+    "author": true
+  },
+  "merges": {
+    "c3": {
+      "2|3": "Fore wing with two or three marginal cells"
+    }
+  }
+}
