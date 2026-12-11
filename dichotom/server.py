@@ -1,6 +1,6 @@
 """本地 Web 界面：可编辑矩阵 + 实时检索表预览。
 
-    python3 run.py ui 样例-螯蜂属级 [--port 8765]
+    python3 run.py ui examples/dryinidae [--port 8765]
 """
 from __future__ import annotations
 
