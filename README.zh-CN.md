@@ -2,7 +2,7 @@
 
 **给分类学者的二歧检索表编辑器。** 专心写检索表，别跟排版较劲。
 
-[English](README.md)
+[English](README.md) · [产品介绍](docs/introduction.zh-CN.md)
 
 一个本地网页工具：把形态矩阵变成一份 Zootaxa 版式的二歧检索表，导出的 Word 能直接进稿；
 矩阵不够灵活的时候，就回到树上去改结构。
